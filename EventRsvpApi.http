@@ -1,0 +1,6 @@
+@EventRsvpApi_HostAddress = http://localhost:5277
+
+GET {{EventRsvpApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
